@@ -1,7 +1,7 @@
 %global debug_package %{nil}
 
 Name:           pueue
-Version:        4.0.4
+Version:        4.0.5
 Release:        1%{?dist}
 Summary:        CLI task manager for long-running tasks
 
@@ -65,6 +65,9 @@ install -Dpm 644 utils/_%{name} %{buildroot}%{_datadir}/zsh/site-functions/_%{na
 %{_datadir}/zsh/site-functions/_%{name}
 
 %changelog
+* Fri Nov 27 2026 cyqsimon - 4.0.5-1
+- Release 4.0.5
+
 * Sun Mar 08 2026 cyqsimon - 4.0.4-1
 - Release 4.0.4
 
