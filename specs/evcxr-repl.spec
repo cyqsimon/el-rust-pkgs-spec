@@ -2,7 +2,7 @@
 %global _bin_name evcxr
 
 Name:           evcxr-repl
-Version:        0.22.0
+Version:        0.23.0
 Release:        1%{?dist}
 Summary:        A Rust REPL
 
@@ -40,6 +40,9 @@ install -Dpm 755 -t %{buildroot}%{_bindir} target/release/%{_bin_name}
 %{_bindir}/%{_bin_name}
 
 %changelog
+* Fri Nov 27 2026 cyqsimon - 0.23.0-1
+- Release 0.23.0
+
 * Wed Aug 19 2026 cyqsimon - 0.22.0-1
 - Release 0.22.0
 
