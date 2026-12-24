@@ -44,9 +44,9 @@ You can install the built packages from [COPR](https://copr.fedorainfracloud.org
     </tr>
     <tr>
         <td align="center"><a href="https://github.com/dbrgn/tealdeer">tealdeer</a></td>
+        <td align="center"><a href="https://github.com/greymd/teip">teip</a></td>
         <td align="center"><a href="https://github.com/ducaale/xh">xh</a></td>
         <td align="center">More to come</td>
-        <td align="center"></td>
         <td align="center"></td>
     </tr>
     <tr>
